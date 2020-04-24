@@ -9,3 +9,4 @@
   * Django
 * Bootstrap
 * Docker
+* Tablesorter
